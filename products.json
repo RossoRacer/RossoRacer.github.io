@@ -27,7 +27,7 @@
       "platform": "macOS 13 or later",
       "image": "https://github.com/user-attachments/assets/5b7f933f-4e63-40b8-af57-ba0b6ff3bcbc",
       "repo": "RossoRacer/JX8PSysExStudio",
-      "status": "source",
+      "status": "released",
       "experimental": true
     },
     {
@@ -42,7 +42,7 @@
       "platform": "macOS",
       "image": "https://github.com/user-attachments/assets/01a0e6b2-1a24-4746-944d-833e2d9be0da",
       "repo": "RossoRacer/JXBankConverter",
-      "status": "source",
+      "status": "released",
       "experimental": true
     },
     {
@@ -58,7 +58,7 @@
       "platform": "macOS",
       "image": "https://github.com/user-attachments/assets/fce092d9-f697-4cf1-8789-362abccdce04",
       "repo": "RossoRacer/JX-8P-Bank-Maker",
-      "status": "source",
+      "status": "released",
       "experimental": true
     },
     {
@@ -73,7 +73,7 @@
       "platform": "macOS",
       "image": "https://github.com/user-attachments/assets/76cfcd66-07dc-450b-8039-9fc1ad5badc4",
       "repo": "RossoRacer/JX-Patch-Stripper",
-      "status": "source",
+      "status": "released",
       "experimental": true
     },
     {
@@ -90,7 +90,7 @@
       "platform": "macOS",
       "image": "https://github.com/user-attachments/assets/c8b3a8f3-d915-4446-b5ae-64794cdc500f",
       "repo": "RossoRacer/WavChopper",
-      "status": "source",
+      "status": "released",
       "experimental": true
     }
   ]
