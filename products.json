@@ -1,0 +1,97 @@
+{
+  "studio": "GNM Audio Engineering",
+  "products": [
+    {
+      "id": "powehi",
+      "name": "Pōwehi",
+      "kind": "plugin",
+      "tagline": "Mono / 8 / 16 voice polysynth with a 16-step sequencer.",
+      "description": "Two oscillators with sync and FM, two multimode filters, five envelope outputs, two LFOs, a stereo chorus and a 16-step sequencer, laid out one knob per job on a single panel.",
+      "platform": "macOS · Audio Unit, VST3, standalone",
+      "image": "powehi/panel.png",
+      "page": "powehi/",
+      "repo": "RossoRacer/Powehi",
+      "status": "soon"
+    },
+    {
+      "id": "jx8p-sysex-studio",
+      "name": "JX-8P SysEx Studio",
+      "kind": "app",
+      "tagline": "Random banks and patch morphing for the Roland JX-8P.",
+      "description": "Two tools in one app. Random Bank makes 32 brand-new patches and saves them as a factory-format JX-8P bank. Morph Presets blends two JX-8P, JX-10 or MKS-70 patches with a slider and saves the result as a new patch.",
+      "features": [
+        "Random Bank: 32 new patches in one SysEx file",
+        "Morph Presets: drag in two patches and blend them",
+        "Auto-generated file names such as Solar-Drift-4821.syx"
+      ],
+      "platform": "macOS 13 or later",
+      "image": "https://github.com/user-attachments/assets/5b7f933f-4e63-40b8-af57-ba0b6ff3bcbc",
+      "repo": "RossoRacer/JX8PSysExStudio",
+      "status": "source",
+      "experimental": true
+    },
+    {
+      "id": "jx-bank-converter",
+      "name": "JX Bank Converter",
+      "kind": "app",
+      "tagline": "Convert JX-8P banks for the JX-10 and MKS-70.",
+      "description": "Converts banks of JX-8P presets into banks that can be used on the JX-10 and MKS-70, using a validation reference.",
+      "features": [
+        "Simple drag and drop interface"
+      ],
+      "platform": "macOS",
+      "image": "https://github.com/user-attachments/assets/01a0e6b2-1a24-4746-944d-833e2d9be0da",
+      "repo": "RossoRacer/JXBankConverter",
+      "status": "source",
+      "experimental": true
+    },
+    {
+      "id": "jx-8p-bank-maker",
+      "name": "JX-8P Bank Maker",
+      "kind": "app",
+      "tagline": "Build a JX-8P bank by dragging patches into slots.",
+      "description": "Drag single patches from a JX-8P, JX-10 or MKS-70, groups of patches or whole banks (up to 32 patches, JX-8P size) into the numbered slots. When the bank is full, save it as a JX-8P bank.",
+      "features": [
+        "Simple drag and drop interface",
+        "Accepts single patches, groups or whole banks"
+      ],
+      "platform": "macOS",
+      "image": "https://github.com/user-attachments/assets/fce092d9-f697-4cf1-8789-362abccdce04",
+      "repo": "RossoRacer/JX-8P-Bank-Maker",
+      "status": "source",
+      "experimental": true
+    },
+    {
+      "id": "jx-patch-stripper",
+      "name": "JX Patch Stripper",
+      "kind": "app",
+      "tagline": "Pull single patches out of JX banks.",
+      "description": "Strips individual patches out of JX-8P, JX-10 and MKS-70 banks and saves them in folders.",
+      "features": [
+        "Simple drag and drop interface"
+      ],
+      "platform": "macOS",
+      "image": "https://github.com/user-attachments/assets/76cfcd66-07dc-450b-8039-9fc1ad5badc4",
+      "repo": "RossoRacer/JX-Patch-Stripper",
+      "status": "source",
+      "experimental": true
+    },
+    {
+      "id": "wavchopper",
+      "name": "WavChopper",
+      "kind": "app",
+      "tagline": "Split a wavetable .wav into single-cycle waves.",
+      "description": "Splits a wavetable .wav file into individual single-cycle waves at 128, 256, 512, 1024 or 2048 samples. Each cycle is saved as its own numbered .wav in a new folder next to the original. Sample rate, bit depth and channels are left exactly as they were.",
+      "features": [
+        "Cycle sizes 128 to 2048 samples",
+        "Drop in several files at once",
+        "No resampling or conversion"
+      ],
+      "platform": "macOS",
+      "image": "https://github.com/user-attachments/assets/c8b3a8f3-d915-4446-b5ae-64794cdc500f",
+      "repo": "RossoRacer/WavChopper",
+      "status": "source",
+      "experimental": true
+    }
+  ]
+}
