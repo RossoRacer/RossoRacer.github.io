@@ -29,7 +29,8 @@
       "image": "https://github.com/user-attachments/assets/5b7f933f-4e63-40b8-af57-ba0b6ff3bcbc",
       "repo": "RossoRacer/JX8PSysExStudio",
       "status": "released",
-      "experimental": true
+      "experimental": true,
+      "downloadUrl": "https://github.com/RossoRacer/JX8PSysExStudio/releases/download/V1.0/JX8PSysExStudio.2026-12-28.17-32-07.zip"
     },
     {
       "id": "jx-bank-converter",
@@ -44,7 +45,8 @@
       "image": "https://github.com/user-attachments/assets/01a0e6b2-1a24-4746-944d-833e2d9be0da",
       "repo": "RossoRacer/JXBankConverter",
       "status": "released",
-      "experimental": true
+      "experimental": true,
+      "downloadUrl": "https://github.com/RossoRacer/JXBankConverter/releases/download/V1.0/JXBankConverter.2026-12-28.17-38-59.zip"
     },
     {
       "id": "jx-8p-bank-maker",
@@ -60,7 +62,8 @@
       "image": "https://github.com/user-attachments/assets/fce092d9-f697-4cf1-8789-362abccdce04",
       "repo": "RossoRacer/JX-8P-Bank-Maker",
       "status": "released",
-      "experimental": true
+      "experimental": true,
+      "downloadUrl": "https://github.com/RossoRacer/JX-8P-Bank-Maker/releases/download/V1.0/JX8P.Bank.Maker.2026-12-28.17-47-13.zip"
     },
     {
       "id": "jx-patch-stripper",
@@ -75,7 +78,8 @@
       "image": "https://github.com/user-attachments/assets/76cfcd66-07dc-450b-8039-9fc1ad5badc4",
       "repo": "RossoRacer/JX-Patch-Stripper",
       "status": "released",
-      "experimental": true
+      "experimental": true,
+      "downloadUrl": "https://github.com/RossoRacer/JX-Patch-Stripper/releases/download/V1.0/JX.Patch.Stripper.2026-12-28.17-45-08.zip"
     },
     {
       "id": "wavchopper",
@@ -92,7 +96,8 @@
       "image": "https://github.com/user-attachments/assets/c8b3a8f3-d915-4446-b5ae-64794cdc500f",
       "repo": "RossoRacer/WavChopper",
       "status": "released",
-      "experimental": true
+      "experimental": true,
+      "downloadUrl": "https://github.com/RossoRacer/WavChopper/releases/download/V1.0/WavChopper.2026-12-28.17-42-18.zip"
     }
   ]
 }
