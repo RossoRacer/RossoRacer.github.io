@@ -11,7 +11,8 @@
       "image": "powehi/panel.png",
       "page": "powehi/",
       "repo": "RossoRacer/Powehi",
-      "status": "released"
+      "status": "released",
+      "downloadUrl": "https://github.com/RossoRacer/Powehi/releases/latest/download/Powehi-1.0.zip"
     },
     {
       "id": "jx8p-sysex-studio",
