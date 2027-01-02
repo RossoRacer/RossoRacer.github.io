@@ -2,6 +2,19 @@
   "studio": "GNM Audio Engineering",
   "products": [
     {
+      "id": "visc-o-tron",
+      "name": "Visc-o-Tron",
+      "kind": "plugin",
+      "tagline": "Steampunk multi-voice unison effect.",
+      "description": "Up to eight detuned voices spread across the stereo field, with DAW-synced LFOs for Dry/Wet, Rate and Stereo Width, and twelve factory presets.",
+      "platform": "macOS · Audio Unit, VST3, standalone",
+      "image": "visc-o-tron/panel.png",
+      "page": "visc-o-tron/",
+      "repo": "RossoRacer/Visc-o-Tron",
+      "status": "soon",
+      "downloadUrl": "https://github.com/RossoRacer/Visc-o-Tron/releases/latest/download/Visc-o-Tron-1.0.zip"
+    },
+    {
       "id": "powehi",
       "name": "Pōwehi",
       "kind": "plugin",

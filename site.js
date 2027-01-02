@@ -24,8 +24,8 @@ async function drawHub() {
   const fill = (id, list) => { const el = document.getElementById(id); if (el) el.innerHTML = list.map(card).join('') || '<p class="caption">Nothing here yet.</p>'; };
   fill('plugins', ps.filter((p) => p.kind === 'plugin'));
   fill('apps', ps.filter((p) => p.kind !== 'plugin'));
-  const f = ps.find((p) => p.id === 'powehi'), el = document.getElementById('featured');
-  if (f && el) el.innerHTML = `<img src="${esc(f.image)}" alt="The ${esc(f.name)} front panel"><div><p class="label">New plug-in</p><h2>${esc(f.name)}</h2><p>${esc(f.description)}</p><div class="chips"><span>Audio Unit</span><span>VST3</span><span>Standalone</span></div><div class="actions"><a class="btn main small" href="${esc(pageOf(f))}">See P\u014dwehi</a>${BTN(f)}</div></div>`;
+  const f = ps.find((p) => p.id === 'visc-o-tron'), el = document.getElementById('featured');
+  if (f && el) el.innerHTML = `<img src="${esc(f.image)}" alt="The ${esc(f.name)} front panel"><div><p class="label">New plug-in</p><h2>${esc(f.name)}</h2><p>${esc(f.description)}</p><div class="chips"><span>Audio Unit</span><span>VST3</span><span>Standalone</span></div><div class="actions"><a class="btn main small" href="${esc(pageOf(f))}">See ${esc(f.name)}</a>${BTN(f)}</div></div>`;
 }
 async function drawProduct() {
   const id = new URLSearchParams(location.search).get('p'), ps = await load(), p = ps.find((x) => x.id === id), el = document.getElementById('product');
